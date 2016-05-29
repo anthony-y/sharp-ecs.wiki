@@ -14,7 +14,7 @@ Returns the component you just added (¯\_(ツ)_/¯)
 
 Removes "component" if it isn't null and "this" contains the component.
 
-#### T GetComponent<T>() where T : IComponent ####
+#### T GetComponent< T >() where T : IComponent ####
 
 Checks through Components for a component of type "T". If it doesn't have one, throw ComponentNotFoundException.
 Otherwise returns the first component of that type.
