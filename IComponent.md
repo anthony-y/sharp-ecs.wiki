@@ -1,1 +1,1 @@
-This is a blank interface that you should have all your component types implement.
+This is a blank interface that you should have all your component types implement. **Components should not contain any logic, only data.**
