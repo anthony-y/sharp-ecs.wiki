@@ -1,0 +1,1 @@
+This is a blank interface that you should have all your component types implement.
